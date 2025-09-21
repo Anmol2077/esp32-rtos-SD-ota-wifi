@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html>
+<style>
+
+  body   {background-color:rgba(255,255,100,0.2)}
+
+  h1     {font-size: 20px; color: rgb(156, 5, 5); text-			     align:center; font-family:calibri}
+
+
+@keyframes up-right {
+    0% {
+        transform: scale(1);
+        opacity: .25
+    }
+    50% {
+        transform: scale (1, 5);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: .25;
+    }
+}
+.circle {
+    border-radius: 50%;
+    width: 21px;
+    height: 21px;
+    opacity: .25;
+}
+.red {
+    background-color: blue;
+    position: absolute;
+    top: 3%;
+    left: 97%;
+    -webkit-animation: up-right 1s infinite;
+    -moz-animation: up-right 1s infinite;
+    -o-animation: up-right 1s infinite;
+    animation: up-right 1s infinite;
+}
+
+  .resizable
+  {
+    resize: both;
+    overflow: scroll;
+    border: 1px solid black;
+  }
+
+hr {
+  display: block;
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+  margin-left: auto;
+  margin-right: auto;
+  border-style: inset;
+  border-width: 1px;
+}
+  #btn
+  {
+      background-color:#ff3c00b7;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 4px 35px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 300px;
+  	  left: 300px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+  #btn:hover {opacity: 1}
+
+    #btn1
+  {
+      background-color:#ff3c00b7;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 4px 4px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 300px;
+  	  left: 177px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+   #btn1:hover {opacity: 1}
+
+  #btn2
+  {
+      background-color:#ff3c00b7;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 4px 4px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 300px;
+  	  left: 66px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+   #btn2:hover {opacity: 1}
+
+  #btn3
+  {
+      background-color:#ff3c00b7;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 4px 4px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 300px;
+  	  left: 10px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+   #btn3:hover {opacity: 1}
+   
+  #btn4
+  {
+      background-color:#ff3c00b7;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 4px 20px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 345px;
+  	  left: 310px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+   #btn4:hover {opacity: 1}
+   
+  #btn5
+  {
+      background-color:#ff3c00b7;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 350px;
+  	  left: 420px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+   #btn5:hover {opacity: 1}
+
+  #btn6
+  {
+      background-color:#ff3c00b7;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 350px;
+  	  left: 480px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+   #btn6:hover {opacity: 1}
+
+  #btn7
+  {
+      background-color:#ff3c00b7;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 350px;
+  	  left: 560px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+   #btn7:hover {opacity: 1}
+   
+  #btn8
+  {
+      background-color:#ff3c00b7;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 350px;
+  	  left: 660px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+   #btn8:hover {opacity: 1}
+   
+  #btn9
+  {
+      background-color:#ff3c00b7;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 350px;
+  	  left: 730px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+   #btn9:hover {opacity: 1}
+   
+  #btn10
+  {
+      background-color:#ff3c00b7;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 350px;
+  	  left: 840px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+   #btn10:hover {opacity: 1}
+   
+  #btn11
+  {
+      background-color:#ff3c00b0;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 350px;
+  	  left: 910px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+  #btn11:hover {opacity: 1}
+  
+    #btn12
+  {
+      background-color:#ff3c00b0;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 385px;
+  	  left: 420px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+  #btn12:hover {opacity: 1}
+  
+    #btn13
+  {
+      background-color:#ff3c00b0;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 385px;
+  	  left: 515px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+  #btn13:hover {opacity: 1}
+  
+    #btn14
+  {
+      background-color:#ff3c00b0;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 385px;
+  	  left: 585px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+  #btn14:hover {opacity: 1}
+  
+    #btn15
+  {
+      background-color:#ff3c00b0;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 385px;
+  	  left: 715px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+  #btn15:hover {opacity: 1}
+  
+    #btn16
+  {
+      background-color:#ff3c00b0;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 385px;
+  	  left: 835px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+  #btn16:hover {opacity: 1}
+  
+    #btn17
+  {
+      background-color:#ff3c00b0;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 420px;
+  	  left: 420px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+  #btn17:hover {opacity: 1}
+  
+    #btn18
+  {
+      background-color:#ff3c00b0;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 420px;
+  	  left: 565px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+  #btn18:hover {opacity: 1}
+  
+      #btn19
+  {
+      background-color:#ff3c00b0;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 420px;
+  	  left: 730px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+  #btn19:hover {opacity: 1}
+  
+      #btn20
+  {
+      background-color:#ff3c00b0;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 0px 12px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 420px;
+  	  left: 900px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+  #btn20:hover {opacity: 1}
+  
+  #btn21
+  {
+      background-color:#ff3c00b0;
+      border: solid 2px rgb(40, 40, 0);
+      color: black;
+      padding: 4px 5px;
+      font-weight: bold;
+      font: 16px arial, sans-serif;
+      position: absolute;
+      top: 390px;
+  	  left: 310px;
+      line-height: 22px;
+      border-radius: 10%;
+      opacity: 0.9;
+      overflow: hidden;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.1s;
+  }
+  #btn21:hover {opacity: 1}
+
+#r1
+{
+  position: absolute;
+  z-index: 9;
+  left: 415px;
+  top: 45px;
+  background-color: #f1f1f1;
+  text-align: center;
+  border: 1px solid #d3d3d3;
+}
+
+#r1header
+{
+  padding: 2px;
+  cursor: move;
+  z-index: 10;
+  background-color: #219113;
+  color: #fff;
+}
+
+#r3
+{
+  position: absolute;
+  z-index: 9;
+  left: 10px;
+  top: 180px;
+  background-color: #f1f1f1;
+  text-align: center;
+  border: 1px solid #d3d3d3;
+}
+
+#r3header
+{
+  padding: 2px;
+  cursor: move;
+  z-index: 9;
+  background-color: #219113;
+  color: #fff;
+}
+
+#r2
+{
+  position: absolute;
+  z-index: 8;
+  left: 10px;
+  top: 45px;
+  background-color: #f1f1f1;
+  text-align: center;
+  border: 1px solid #d3d3d3;
+}
+
+#r2header
+{
+  padding: 2px;
+  cursor: move;
+  z-index: 10;
+  background-color: #2196F3;
+  color: #fff;
+}
+
+p.solid {border-style: solid;}
+
+.div1 {
+  width: 300px;
+  height: 150px;
+  border: 1px solid black;
+}
+
+</style>
+
+<body>
+<h1>|-----------------------------------------------------------------------Anmol MCU Diagnostics-----------------------------------------------------------------------|</h1>
+
+<div id="r1">
+
+<div id="r1header">Response</div>
+<label for="b">Received response data</label></br>
+<textarea id="a" name="rp" rows="15" cols="80" readonly=""></textarea></br>
+
+</div>
+
+<div class="circle red"></div>
+
+<div id="r2">
+
+<div id="r2header">Request</div>
+<label for="b">Diagnostics Request data</label></br>
+<textarea id="b" name="rq" rows="5" cols="50"></textarea></br>
+
+</div>
+
+<div id="r3">
+
+<div id="r3header">Request History</div>
+<textarea id="c" name="rsp" rows="5" cols="50" readonly=""></textarea></br>
+
+</div>
+
+</br></br></br></br></br></br></br></br></br></br>
+
+<a href="#" id="btn" ONCLICK='senddata()'>send</a>
+<a href="#" id="btn1" ONCLICK='cleardatad()'>clear response</a>
+<a href="#" id="btn2" ONCLICK='cleardatas()'>clear request</a>
+<a href="#" id="btn3" ONCLICK='clearhist()'>clear</a>
+<a href="#" id="btn4" ONCLICK='sendreq()'>request</a>
+
+<a href="#" id="btn5" ONCLICK='c1()'>idle</a>
+<a href="#" id="btn6" ONCLICK='c2()'>unlock</a>
+<a href="#" id="btn7" ONCLICK='c3()'>pinstatus</a>
+<a href="#" id="btn8" ONCLICK='c4()'>clock</a>
+<a href="#" id="btn9" ONCLICK='c5()'>boolstatus</a>
+<a href="#" id="btn10" ONCLICK='c6()'>reset</a>
+<a href="#" id="btn11" ONCLICK='c7()'>runtime</a>
+<a href="#" id="btn12" ONCLICK='c8()'>memory</a>
+<a href="#" id="btn13" ONCLICK='c9()'>timer</a>
+<a href="#" id="btn14" ONCLICK='c10()'>powerontime</a>
+<a href="#" id="btn15" ONCLICK='c11()'>mculifetime</a>
+<a href="#" id="btn16" ONCLICK='c12()'>pin_modestatus</a>
+<a href="#" id="btn17" ONCLICK='c13()'>pin_busystatus</a>
+<a href="#" id="btn18" ONCLICK='c14()'>pin_servicestatus</a>
+<a href="#" id="btn19" ONCLICK='c15()'>pin_modesetstatus</a>
+<a href="#" id="btn20" ONCLICK='c16()'>poweroncount</a>
+<a href="#" id="btn21" ONCLICK='sdexplorer()'>SD explorer</a>
+
+</br></br></br></br></br></br>
+
+<pre></pre>
+
+<button ONCLICK='aa()'>a</button>
+<button ONCLICK='bb()'>b</button>
+<button ONCLICK='cc()'>c</button>
+<button ONCLICK='dd()'>d</button>
+<button ONCLICK='ee()'>e</button>
+<button ONCLICK='ff()'>f</button>
+<button ONCLICK='gg()'>g</button>
+<button ONCLICK='hh()'>h</button>
+<button ONCLICK='ii()'>i</button>
+<button ONCLICK='jj()'>j</button>
+<button ONCLICK='kk()'>k</button>
+
+<pre></pre>
+
+<button ONCLICK='ll()'>l</button>
+<button ONCLICK='mm()'>m</button>
+<button ONCLICK='nn()'>n</button>
+<button ONCLICK='oo()'>o</button>
+<button ONCLICK='pp()'>p</button>
+<button ONCLICK='qq()'>q</button>
+<button ONCLICK='rr()'>r</button>
+<button ONCLICK='ss()'>s</button>
+<button ONCLICK='tt()'>t</button>
+<button ONCLICK='uu()'>u</button>
+<button ONCLICK='vv()'>v</button>
+
+<pre></pre>
+
+<button ONCLICK='ww()'>w</button>
+<button ONCLICK='xx()'>x</button>
+<button ONCLICK='yy()'>y</button>
+<button ONCLICK='zz()'>z</button>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;
+
+<button ONCLICK='a1()'>@</button>
+<button ONCLICK='a2()'>$</button>
+<button ONCLICK='a3()'>-</button>
+<button ONCLICK='a4()'>*</button>
+
+
+<pre></pre>
+
+<button ONCLICK='b0()'>0</button>
+<button ONCLICK='b1()'>1</button>
+<button ONCLICK='b2()'>2</button>
+<button ONCLICK='b3()'>3</button>
+<button ONCLICK='b4()'>4</button>
+<button ONCLICK='b5()'>5</button>
+<button ONCLICK='b6()'>6</button>
+<button ONCLICK='b7()'>7</button>
+<button ONCLICK='b8()'>8</button>
+<button ONCLICK='b9()'>9</button>
+<button ONCLICK='b10()'>0</button>
+
+<script>
+//Make the DIV element draggagle:
+
+//////////////////////////////////////////////////////////
+
+dragElement(document.getElementById("r1"));
+dragElement(document.getElementById("r2"));
+dragElement(document.getElementById("r3"));
+
+function dragElement(elmnt)
+{
+
+  var pos1 = 0, pos2 = 0, pos3 = 0, pos4 = 0;
+
+  if (document.getElementById(elmnt.id + "header"))
+  {
+    /* if present, the header is where you move the DIV from:*/
+    document.getElementById(elmnt.id + "header").onmousedown = dragMouseDown;
+  }
+  else
+  {
+    /* otherwise, move the DIV from anywhere inside the DIV:*/
+    elmnt.onmousedown = dragMouseDown;
+  }
+
+  function dragMouseDown(e)
+  {
+    e = e || window.event;
+    e.preventDefault();
+    // get the mouse cursor position at startup:
+    pos3 = e.clientX;
+    pos4 = e.clientY;
+    document.onmouseup = closeDragElement;
+    // call a function whenever the cursor moves:
+    document.onmousemove = elementDrag;
+  }
+
+  function elementDrag(e)
+  {
+    e = e || window.event;
+    e.preventDefault();
+    // calculate the new cursor position:
+    pos1 = pos3 - e.clientX;
+    pos2 = pos4 - e.clientY;
+    pos3 = e.clientX;
+    pos4 = e.clientY;
+    // set the element's new position:
+    elmnt.style.top = (elmnt.offsetTop - pos2) + "px";
+    elmnt.style.left = (elmnt.offsetLeft - pos1) + "px";
+  }
+
+  function closeDragElement()
+  {
+    /* stop moving when mouse button is released:*/
+    document.onmouseup = null;
+    document.onmousemove = null;
+  }
+}
+
+
+///////////////////////////////////////////////////
+
+InitWebSocket()
+
+function InitWebSocket()
+{
+  websock = new WebSocket('ws://'+window.location.hostname+':81/');
+
+  websock.onmessage=function(evt)
+  {
+       JSONobj = JSON.parse(evt.data);
+
+       dest = document.getElementById("a");
+       dest.value += JSONobj.MSG;
+       dest.value += "\n";
+	   dest.scrollTop = dest.scrollHeight;
+
+       document.getElementById("message").value = JSONobj.MSG;
+  }
+}
+
+/////////////////////////////////////////////////////
+
+  function button()
+  {
+    btn = 'x=@a0$';
+    websock.send(btn);
+  }
+
+ /////////////////////////////////////////////////////
+
+  function sayHi()
+  {
+  var txtName = document.getElementById("txtName");
+  var txtOutput = document.getElementById("txtOutput");
+  }
+
+ /////////////////////////////////////////////////////
+
+  function senddata()
+  {
+    src = document.getElementById("b");
+    hist = document.getElementById("c");
+    btn = src.value;
+    hist.value += btn;
+    hist.value += "\n";
+	hist.scrollTop = hist.scrollHeight;
+    websock.send(btn);
+  }
+//////////////////////////////////////////////////////
+
+  function sendreq()
+  {
+    src = document.getElementById("b");
+    hist = document.getElementById("c");
+    btn = src.value;
+    btn += "$";
+    hist.value += btn;
+    hist.value += "\n";
+	hist.scrollTop = hist.scrollHeight;
+    websock.send(btn);
+  }
+
+ /////////////////////////////////////////////////////
+
+   function cleardatad()
+  {
+    dest = document.getElementById("a");
+    dest.value = "";
+  }
+
+ /////////////////////////////////////////////////////
+
+ function cleardatas()
+  {
+    src = document.getElementById("b");
+    src.value = "";
+  }
+
+ /////////////////////////////////////////////////////
+
+ function clearhist()
+  {
+    hs = document.getElementById("c");
+    hs.value = "";
+  }
+
+ /////////////////////////////////////////////////////
+ 
+function aa()  { hs = document.getElementById("b");hs.value += "@a"; }
+function bb()  { hs = document.getElementById("b");hs.value += "@b"; }
+function cc()  { hs = document.getElementById("b");hs.value += "@c"; }
+function dd()  { hs = document.getElementById("b");hs.value += "@d"; }
+function ee()  { hs = document.getElementById("b");hs.value += "@e"; }
+function ff()  { hs = document.getElementById("b");hs.value += "@f"; }
+function gg()  { hs = document.getElementById("b");hs.value += "@g"; }
+function hh()  { hs = document.getElementById("b");hs.value += "@h"; }
+function ii()  { hs = document.getElementById("b");hs.value += "@i"; }
+function jj()  { hs = document.getElementById("b");hs.value += "@j"; }
+function kk()  { hs = document.getElementById("b");hs.value += "@k"; }
+function ll()  { hs = document.getElementById("b");hs.value += "@l"; }
+function mm()  { hs = document.getElementById("b");hs.value += "@m"; }
+function nn()  { hs = document.getElementById("b");hs.value += "@n"; }
+function oo()  { hs = document.getElementById("b");hs.value += "@o"; }
+function pp()  { hs = document.getElementById("b");hs.value += "@p"; }
+function qq()  { hs = document.getElementById("b");hs.value += "@q"; }
+function rr()  { hs = document.getElementById("b");hs.value += "@r"; }
+function ss()  { hs = document.getElementById("b");hs.value += "@s"; }
+function tt()  { hs = document.getElementById("b");hs.value += "@t"; }
+function uu()  { hs = document.getElementById("b");hs.value += "@u"; }
+function vv()  { hs = document.getElementById("b");hs.value += "@v"; }
+function ww()  { hs = document.getElementById("b");hs.value += "@w"; }
+function xx()  { hs = document.getElementById("b");hs.value += "@x"; }
+function yy()  { hs = document.getElementById("b");hs.value += "@y"; }
+function zz()  { hs = document.getElementById("b");hs.value += "@z"; }
+
+
+function b0()  { hs = document.getElementById("b");hs.value += "0"; }
+function b1()  { hs = document.getElementById("b");hs.value += "1"; }
+function b2()  { hs = document.getElementById("b");hs.value += "2"; }
+function b3()  { hs = document.getElementById("b");hs.value += "3"; }
+function b4()  { hs = document.getElementById("b");hs.value += "4"; }
+function b5()  { hs = document.getElementById("b");hs.value += "5"; }
+function b6()  { hs = document.getElementById("b");hs.value += "6"; }
+function b7()  { hs = document.getElementById("b");hs.value += "7"; }
+function b8()  { hs = document.getElementById("b");hs.value += "8"; }
+function b9()  { hs = document.getElementById("b");hs.value += "9"; }
+function b10()  { hs = document.getElementById("b");hs.value += "0"; }
+
+function a1()  { hs = document.getElementById("b");hs.value += "@"; }
+function a2()  { hs = document.getElementById("b");hs.value += "$"; }
+function a3()  { hs = document.getElementById("b");hs.value += "-"; }
+function a4()  { hs = document.getElementById("b");hs.value += "*"; }
+
+/////////////////////////////////////////////////////
+
+function c1()  { hist = document.getElementById("c");btn = "@a8$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c2()  { hist = document.getElementById("c");btn = "@a01236$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c3()  { hist = document.getElementById("c");btn = "@g0$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c4()  { hist = document.getElementById("c");btn = "@b3$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c5()  { hist = document.getElementById("c");btn = "@b9$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c6()  { hist = document.getElementById("c");btn = "@b1$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c7()  { hist = document.getElementById("c");btn = "@a6$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c8()  { hist = document.getElementById("c");btn = "@a7$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c9()  { hist = document.getElementById("c");btn = "@b0$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c10()  { hist = document.getElementById("c");btn = "@a9$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c11()  { hist = document.getElementById("c");btn = "@b4$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c12()  { hist = document.getElementById("c");btn = "@g1$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c13()  { hist = document.getElementById("c");btn = "@g4$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c14()  { hist = document.getElementById("c");btn = "@g3$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c15()  { hist = document.getElementById("c");btn = "@g2$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+function c16()  { hist = document.getElementById("c");btn = "@b5$";    hist.value += btn;
+    hist.value += "\n";
+ hist.scrollTop = hist.scrollHeight;
+    websock.send(btn); }
+///////////////////////////////////////////////////////////////
+ function sdexplorer()
+ {
+    location.replace("sd")
+ }
+  /////////////////////////////////////////////////////
+</script>
+
+</body>
+</html>
